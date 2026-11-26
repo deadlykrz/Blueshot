@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-glow: rgba(0, 255, 255, 0.4);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #000000;
+  color: #ffffff;
+  font-family: 'Outfit', sans-serif;
+  overflow-x: hidden;
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-[#080808]/95 backdrop-blur-md border border-white/10 shadow-[0_4px_30px_rgba(0,0,0,0.5)] transition-all duration-500;
+    clip-path: polygon(20px 0, 100% 0, 100% calc(100% - 20px), calc(100% - 20px) 100%, 0 100%, 0 20px);
+  }
+  
+  .glass-card:hover {
+    @apply border-primary/40 shadow-[0_0_30px_rgba(0,255,255,0.15)];
+  }
+  
+  .glass-sidebar {
+    @apply bg-[#080808] backdrop-blur-xl border-r border-white/5 shadow-glass;
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 40px), calc(100% - 40px) 100%, 0 100%);
+  }
+
+  .nav-link {
+    @apply flex items-center gap-3 px-4 py-3 transition-all duration-300 text-gray-500 hover:text-white hover:bg-white/5 border border-transparent;
+  }
+
+  .nav-link.active {
+    @apply text-primary bg-primary/5 shadow-neon-sm border-primary/20;
+    clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+  }
+
+  .glow-text {
+    text-shadow: 0 0 15px var(--primary-glow);
+  }
+
+  .shadow-neon {
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+  }
+
+  .btn-geometric {
+    clip-path: polygon(12px 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%, 0 12px);
+    @apply transition-all duration-300 active:scale-95 font-['Orbitron'] font-black uppercase tracking-[0.2em] text-[10px];
+  }
+
+  .btn-geometric-primary {
+    @apply bg-primary text-black shadow-neon hover:scale-[1.02];
+  }
+
+  .btn-geometric-outline {
+    @apply bg-white/5 border border-white/10 text-white hover:bg-white/10;
+  }
+
+  .matrix-select {
+    @apply w-full bg-[#0a0a0a] border border-white/10 p-3 text-xs text-white font-bold outline-none focus:border-primary/50 transition-all cursor-pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2300ffff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 1rem;
+  }
+
+  .matrix-select option {
+    background: #0a0a0a !important;
+    color: #ffffff !important;
+    padding: 12px;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+::-webkit-scrollbar-thumb {
+  background: #111;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #222;
+}

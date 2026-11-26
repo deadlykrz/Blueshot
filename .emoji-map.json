@@ -1,0 +1,422 @@
+{
+  "1562333934954610749": {
+    "oldName": "sym_crossCyan",
+    "newId": "1562333934954610749",
+    "newName": "sym_crossCyan",
+    "animated": false
+  },
+  "1562333938507186237": {
+    "oldName": "cyanbadge",
+    "newId": "1562333938507186237",
+    "newName": "cyanbadge",
+    "animated": true
+  },
+  "1562333941804040233": {
+    "oldName": "TickYes",
+    "newId": "1562333941804040233",
+    "newName": "TickYes",
+    "animated": false
+  },
+  "1562333945406816266": {
+    "oldName": "automod",
+    "newId": "1562333945406816266",
+    "newName": "automod",
+    "animated": false
+  },
+  "1562333958090399816": {
+    "oldName": "info",
+    "newId": "1562333958090399816",
+    "newName": "info",
+    "animated": false
+  },
+  "1562333961135325288": {
+    "oldName": "doty",
+    "newId": "1562333961135325288",
+    "newName": "doty",
+    "animated": true
+  },
+  "1562333964910206986": {
+    "oldName": "omm_ka_kutta",
+    "newId": "1562333964910206986",
+    "newName": "omm_ka_kutta",
+    "animated": true
+  },
+  "1562333968689406045": {
+    "oldName": "Invite",
+    "newId": "1562333968689406045",
+    "newName": "Invite",
+    "animated": false
+  },
+  "1562333972971913307": {
+    "oldName": "feather",
+    "newId": "1562333972971913307",
+    "newName": "feather",
+    "animated": false
+  },
+  "1562333980211282041": {
+    "oldName": "un_info",
+    "newId": "1562333980211282041",
+    "newName": "un_info",
+    "animated": false
+  },
+  "1562333984179097611": {
+    "oldName": "blackdot",
+    "newId": "1562333984179097611",
+    "newName": "blackdot",
+    "animated": true
+  },
+  "1562333987836395571": {
+    "oldName": "Cyan",
+    "newId": "1562333987836395571",
+    "newName": "Cyan",
+    "animated": true
+  },
+  "1562333991015813142": {
+    "oldName": "premium",
+    "newId": "1562333991015813142",
+    "newName": "premium",
+    "animated": true
+  },
+  "1562333994652278855": {
+    "oldName": "antinuke",
+    "newId": "1562333994652278855",
+    "newName": "antinuke",
+    "animated": false
+  },
+  "1562333997995003954": {
+    "oldName": "A_cyanthunder",
+    "newId": "1562333997995003954",
+    "newName": "A_cyanthunder",
+    "animated": true
+  },
+  "1562334001413234738": {
+    "oldName": "youtube",
+    "newId": "1562334001413234738",
+    "newName": "youtube",
+    "animated": false
+  },
+  "1562334004529602562": {
+    "oldName": "YoutubeMusic",
+    "newId": "1562334004529602562",
+    "newName": "YoutubeMusic",
+    "animated": false
+  },
+  "1562334008191230012": {
+    "oldName": "soundcloud",
+    "newId": "1562334008191230012",
+    "newName": "soundcloud",
+    "animated": false
+  },
+  "1562334012012236980": {
+    "oldName": "spotify",
+    "newId": "1562334012012236980",
+    "newName": "spotify",
+    "animated": false
+  },
+  "1562334015556685825": {
+    "oldName": "Support",
+    "newId": "1562334015556685825",
+    "newName": "Support",
+    "animated": false
+  },
+  "1562334019255795722": {
+    "oldName": "admin",
+    "newId": "1562334019255795722",
+    "newName": "admin",
+    "animated": false
+  },
+  "1562334022825414696": {
+    "oldName": "STAFFSPC",
+    "newId": "1562334022825414696",
+    "newName": "STAFFSPC",
+    "animated": false
+  },
+  "1562334026235121825": {
+    "oldName": "vip",
+    "newId": "1562334026235121825",
+    "newName": "vip",
+    "animated": false
+  },
+  "1562334031272607794": {
+    "oldName": "Cyan_Alert",
+    "newId": "1562334031272607794",
+    "newName": "Cyan_Alert",
+    "animated": true
+  },
+  "1562334034846027876": {
+    "oldName": "Artist",
+    "newId": "1562334034846027876",
+    "newName": "Artist",
+    "animated": false
+  },
+  "1562334038256123934": {
+    "oldName": "stats",
+    "newId": "1562334038256123934",
+    "newName": "stats",
+    "animated": false
+  },
+  "1562334042517544980": {
+    "oldName": "loader",
+    "newId": "1562334042517544980",
+    "newName": "loader",
+    "animated": true
+  },
+  "1562334046082826312": {
+    "oldName": "blue_pause",
+    "newId": "1562334046082826312",
+    "newName": "blue_pause",
+    "animated": false
+  },
+  "1562334050080006225": {
+    "oldName": "blue_play",
+    "newId": "1562334050080006225",
+    "newName": "blue_play",
+    "animated": false
+  },
+  "1562334053619736750": {
+    "oldName": "stop",
+    "newId": "1562334053619736750",
+    "newName": "stop",
+    "animated": false
+  },
+  "1562334057424232458": {
+    "oldName": "cy_forward",
+    "newId": "1562334057424232458",
+    "newName": "cy_forward",
+    "animated": false
+  },
+  "1562334063384068317": {
+    "oldName": "loop",
+    "newId": "1562334063384068317",
+    "newName": "loop",
+    "animated": false
+  },
+  "1562334067004022855": {
+    "oldName": "Autoplay",
+    "newId": "1562334067004022855",
+    "newName": "Autoplay",
+    "animated": false
+  },
+  "1562334070762115092": {
+    "oldName": "volume",
+    "newId": "1562334070762115092",
+    "newName": "volume",
+    "animated": false
+  },
+  "1562334074339852298": {
+    "oldName": "volume_down",
+    "newId": "1562334074339852298",
+    "newName": "volume_down",
+    "animated": false
+  },
+  "1562334077905014844": {
+    "oldName": "heart_blue",
+    "newId": "1562334077905014844",
+    "newName": "heart_blue",
+    "animated": true
+  },
+  "1562334081730220093": {
+    "oldName": "queue",
+    "newId": "1562334081730220093",
+    "newName": "queue",
+    "animated": false
+  },
+  "1562334084880138271": {
+    "oldName": "Xieron_stolen_emoji_1776485050",
+    "newId": "1562334084880138271",
+    "newName": "Xieron_stolen_emoji_1776485050",
+    "animated": false
+  },
+  "1562334087887331333": {
+    "oldName": "utility",
+    "newId": "1562334087887331333",
+    "newName": "utility",
+    "animated": false
+  },
+  "1562334091590762556": {
+    "oldName": "bots",
+    "newId": "1562334091590762556",
+    "newName": "bots",
+    "animated": false
+  },
+  "1562334094891679835": {
+    "oldName": "Booster3",
+    "newId": "1562334094891679835",
+    "newName": "Booster3",
+    "animated": true
+  },
+  "1562334098473881620": {
+    "oldName": "Sensai_Giveaway",
+    "newId": "1562334098473881620",
+    "newName": "Sensai_Giveaway",
+    "animated": false
+  },
+  "1562334101770600462": {
+    "oldName": "logging",
+    "newId": "1562334101770600462",
+    "newName": "logging",
+    "animated": false
+  },
+  "1562334106153386105": {
+    "oldName": "moderation",
+    "newId": "1562334106153386105",
+    "newName": "moderation",
+    "animated": false
+  },
+  "1562334109341327400": {
+    "oldName": "Music",
+    "newId": "1562334109341327400",
+    "newName": "Music",
+    "animated": false
+  },
+  "1562334112860348446": {
+    "oldName": "Zeta_roles",
+    "newId": "1562334112860348446",
+    "newName": "Zeta_roles",
+    "animated": false
+  },
+  "1562334116261928992": {
+    "oldName": "Zeta_games",
+    "newId": "1562334116261928992",
+    "newName": "Zeta_games",
+    "animated": false
+  },
+  "1562334119847927869": {
+    "oldName": "anxTicket",
+    "newId": "1562334119847927869",
+    "newName": "anxTicket",
+    "animated": false
+  },
+  "1562334123673133088": {
+    "oldName": "Voice",
+    "newId": "1562334123673133088",
+    "newName": "Voice",
+    "animated": false
+  },
+  "1562334127192277002": {
+    "oldName": "Welcome",
+    "newId": "1562334127192277002",
+    "newName": "Welcome",
+    "animated": false
+  },
+  "1562334130933596190": {
+    "oldName": "musicVibes",
+    "newId": "1562334130933596190",
+    "newName": "musicVibes",
+    "animated": true
+  },
+  "1562334134427328512": {
+    "oldName": "Arrow",
+    "newId": "1562334134427328512",
+    "newName": "Arrow",
+    "animated": false
+  },
+  "1562334137803874374": {
+    "oldName": "broken_heart",
+    "newId": "1562334137803874374",
+    "newName": "broken_heart",
+    "animated": true
+  },
+  "1562334141465239583": {
+    "oldName": "cyan",
+    "newId": "1562334141465239583",
+    "newName": "cyan",
+    "animated": false
+  },
+  "1562334145051492442": {
+    "oldName": "forward_white",
+    "newId": "1562334145051492442",
+    "newName": "forward_white",
+    "animated": false
+  },
+  "1562334148830433414": {
+    "oldName": "uo_delete",
+    "newId": "1562334148830433414",
+    "newName": "uo_delete",
+    "animated": false
+  },
+  "1562334152681066496": {
+    "oldName": "Report",
+    "newId": "1562334152681066496",
+    "newName": "Report",
+    "animated": false
+  },
+  "1562334156388704306": {
+    "oldName": "check",
+    "newId": "1562334156388704306",
+    "newName": "check",
+    "animated": false
+  },
+  "1562334160025292884": {
+    "oldName": "PLUS_PLUSBurst",
+    "newId": "1562334160025292884",
+    "newName": "PLUS_PLUSBurst",
+    "animated": true
+  },
+  "1562334170661912597": {
+    "oldName": "wrong",
+    "newId": "1562334170661912597",
+    "newName": "wrong",
+    "animated": false
+  },
+  "1562334174285660250": {
+    "oldName": "bot_wrong",
+    "newId": "1562334174285660250",
+    "newName": "bot_wrong",
+    "animated": false
+  },
+  "1562334177330991186": {
+    "oldName": "Tick",
+    "newId": "1562334177330991186",
+    "newName": "Tick",
+    "animated": false
+  },
+  "1562334181168517160": {
+    "oldName": "tick",
+    "newId": "1562334181168517160",
+    "newName": "tick",
+    "animated": false
+  },
+  "1562334184700121149": {
+    "oldName": "pause",
+    "newId": "1562334184700121149",
+    "newName": "pause",
+    "animated": false
+  },
+  "1562334187866820633": {
+    "oldName": "pause_white",
+    "newId": "1562334187866820633",
+    "newName": "pause_white",
+    "animated": false
+  },
+  "1562334191775907921": {
+    "oldName": "paused",
+    "newId": "1562334191775907921",
+    "newName": "paused",
+    "animated": false
+  },
+  "1562334195399925862": {
+    "oldName": "Loop",
+    "newId": "1562334195399925862",
+    "newName": "Loop",
+    "animated": false
+  },
+  "1562334199057485844": {
+    "oldName": "filter",
+    "newId": "1562334199057485844",
+    "newName": "filter",
+    "animated": true
+  },
+  "1562334202735628299": {
+    "oldName": "M_giveaways",
+    "newId": "1562334202735628299",
+    "newName": "M_giveaways",
+    "animated": true
+  },
+  "1562334206359502858": {
+    "oldName": "BlueMusicNote",
+    "newId": "1562334206359502858",
+    "newName": "BlueMusicNote",
+    "animated": false
+  }
+}

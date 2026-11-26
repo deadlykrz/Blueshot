@@ -1,0 +1,75 @@
+const {
+    SlashCommandBuilder,
+    ContainerBuilder,
+    TextDisplayBuilder,
+    MessageFlags,
+    PermissionFlagsBits,
+    ChannelType
+} = require('discord.js');
+
+module.exports = {
+    data: new SlashCommandBuilder()
+        .setName('unlock')
+        .setDescription('Restore message permissions')
+        .addChannelOption(opt => opt.setName('channel').setDescription('Specific channel to unlock').setRequired(false))
+        .addStringOption(opt => opt.setName('scope').setDescription('Type "all" to unlock every channel').setRequired(false))
+        .addStringOption(opt => opt.setName('reason').setDescription('Reason for the unlock')),
+
+    async execute(interaction, args) {
+        const targetChannel = interaction.options?.getChannel('channel');
+        const scope = interaction.options?.getString('scope')?.toLowerCase() || args?.[0]?.toLowerCase();
+        const reason = interaction.options?.getString('reason') || (args?.length > 1 ? args.slice(1).join(' ') : 'No reason provided');
+        
+        // Permission Check
+        const isAuthorized = interaction.member.permissions.has(PermissionFlagsBits.ManageChannels) || 
+                             interaction.user.id === interaction.guild.ownerId ||
+                             interaction.user.id === process.env.OWNER_ID;
+
+        if (!isAuthorized) {
+            const err = new ContainerBuilder().addTextDisplayComponents(
+                new TextDisplayBuilder().setContent('## <:antinuke:1562333994652278855> Access Denied'),
+                new TextDisplayBuilder().setContent('You need the **Manage Channels** permission to use restoration commands.')
+            );
+            return interaction.reply({ components: [err], flags: MessageFlags.IsComponentsV2 | MessageFlags.Ephemeral });
+        }
+
+        // --- GLOBAL SCOPE (UNLOCK ALL) ---
+        if (scope === 'all') {
+            await interaction.deferReply();
+            const channels = interaction.guild.channels.cache.filter(c => c.type === ChannelType.GuildText);
+            let count = 0;
+
+            for (const channel of channels.values()) {
+                try {
+                    await channel.permissionOverwrites.edit(interaction.guild.roles.everyone, {
+                        SendMessages: true
+                    }, { reason: `Global Restore by ${interaction.user.tag}: ${reason}` });
+                    count++;
+                } catch (e) { }
+            }
+
+            const globalSuccess = new ContainerBuilder().addTextDisplayComponents(
+                new TextDisplayBuilder().setContent(`## <:antinuke:1562333994652278855> Global Restore Executed`),
+                new TextDisplayBuilder().setContent(`Successfully restored accessibility to **${count}** text channels.\n\n**Authorized By:** ${interaction.user.tag}`)
+            );
+            return interaction.editReply({ components: [globalSuccess], flags: MessageFlags.IsComponentsV2 });
+        }
+
+        // --- SINGLE CHANNEL SCOPE ---
+        const channel = targetChannel || interaction.channel;
+        
+        if (!channel.permissionsFor(interaction.guild.members.me).has(PermissionFlagsBits.ManageRoles)) {
+            return interaction.reply({ content: '<:sym_crossCyan:1562333934954610749> **Error:** I lack permission to modify overwrites.', flags: MessageFlags.Ephemeral });
+        }
+
+        await channel.permissionOverwrites.edit(interaction.guild.roles.everyone, {
+            SendMessages: true
+        }, { reason: `Unlocked by ${interaction.user.tag}: ${reason}` });
+
+        const success = new ContainerBuilder().addTextDisplayComponents(
+            new TextDisplayBuilder().setContent(`### <:antinuke:1562333994652278855> Channel Restored`),
+            new TextDisplayBuilder().setContent(`The channel ${channel} has been unlocked.\n\n**Reason:** ${reason}`)
+        );
+        return interaction.reply({ components: [success], flags: MessageFlags.IsComponentsV2 });
+    },
+};
