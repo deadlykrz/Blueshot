@@ -47,7 +47,7 @@ const EmbedPage = () => {
 
   const [channels, setChannels] = useState([]);
   const [roles, setRoles] = useState([]);
-  const [guildInfo, setGuildInfo] = useState({ name: 'Sentinel Elite', memberCount: '1,337' });
+  const [guildInfo, setGuildInfo] = useState({ name: 'Blueshot Elite', memberCount: '1,337' });
 
   const currentMode = settings.mode || 'Embed';
   const currentData = settings.config[currentMode] || {};
@@ -154,7 +154,7 @@ const EmbedPage = () => {
 
     // 1. Resolve variables
     let resolved = text
-      .replace(/{user}/gi, 'Sentinel_User')
+      .replace(/{user}/gi, 'Blueshot_User')
       .replace(/{server}/gi, guildInfo.name)
       .replace(/{server_icon}/gi, guildInfo.icon ? `https://cdn.discordapp.com/icons/${guildId}/${guildInfo.icon}.png` : 'https://cdn.discordapp.com/embed/avatars/0.png')
       .replace(/{member_count}/gi, guildInfo.memberCount)
@@ -209,7 +209,7 @@ const EmbedPage = () => {
 
         // Users
         const userMatch = part.match(/<@!?(\d+)>/);
-        if (userMatch) return <span key={`${lineIdx}-${partIdx}`} className="px-[2px] py-[1px] rounded-[3px] font-bold inline-flex items-center gap-1 bg-[#5865f2]/20 text-[#c9cdf5] hover:bg-[#5865f2] hover:text-white transition-colors cursor-pointer">@Sentinel_User</span>;
+        if (userMatch) return <span key={`${lineIdx}-${partIdx}`} className="px-[2px] py-[1px] rounded-[3px] font-bold inline-flex items-center gap-1 bg-[#5865f2]/20 text-[#c9cdf5] hover:bg-[#5865f2] hover:text-white transition-colors cursor-pointer">@Blueshot_User</span>;
 
         // Inline Markdown (Simple Regex)
         let inline = part
@@ -519,7 +519,7 @@ const EmbedPage = () => {
           </div>
 
           <div className="mt-8 pt-8 border-t border-white/5 opacity-40">
-            <p className="text-[8px] font-black uppercase tracking-[0.4em] text-center">Architectural System v2.1.0 // Sentinel Core</p>
+            <p className="text-[8px] font-black uppercase tracking-[0.4em] text-center">Architectural System v2.1.0 // Blueshot Core</p>
           </div>
         </div>
       </div>

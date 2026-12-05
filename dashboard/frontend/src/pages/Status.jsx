@@ -148,7 +148,7 @@ const Status = ({ botUser }) => {
                 Bot Core & Purpose
               </h2>
               <p>
-                The Blueshot is a high-performance, next-generation Discord security bot engineered to shield communities from rogue administrative actions, malicious automated invites, and destructive attacks. Equipped with instant anti-nuke shielding, robust logging operations, reaction-role systems, and autonomous auto-moderator filters, Sentinel represents state-of-the-art server administration.
+                The Blueshot is a high-performance, next-generation Discord security bot engineered to shield communities from rogue administrative actions, malicious automated invites, and destructive attacks. Equipped with instant anti-nuke shielding, robust logging operations, reaction-role systems, and autonomous auto-moderator filters, Blueshot represents state-of-the-art server administration.
               </p>
             </div>
 

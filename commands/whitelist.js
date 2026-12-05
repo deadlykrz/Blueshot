@@ -39,7 +39,7 @@ module.exports = {
                 
                 const con = AntiNukeUI.buildUserConfigContainer(userObj.id, settings.whitelists[userObj.id], true, false);
                 con.addSeparatorComponents(new SeparatorBuilder().setDivider(true).setSpacing(SeparatorSpacingSize.Small));
-                con.addTextDisplayComponents(new TextDisplayBuilder().setContent(`*Powered by Sentinel Development*`));
+                con.addTextDisplayComponents(new TextDisplayBuilder().setContent(`*Powered by Blueshot Development*`));
                 return interaction.reply({ components: [con], flags: MessageFlags.IsComponentsV2 });
             }
         }

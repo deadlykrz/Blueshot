@@ -513,7 +513,7 @@ const ReactionRoles = () => {
                                             <Fingerprint size={16} className="text-primary opacity-50" />
                                         </div>
                                         <div className="space-y-1 flex-1">
-                                            <p className="text-[11px] font-black font-['Orbitron'] text-white">Viora Sentinel <span className="ml-1 px-1 py-0.5 bg-primary text-black text-[7px] uppercase font-black">Bot</span></p>
+                                            <p className="text-[11px] font-black font-['Orbitron'] text-white">Viora Blueshot <span className="ml-1 px-1 py-0.5 bg-primary text-black text-[7px] uppercase font-black">Bot</span></p>
                                             
                                             <div className="mt-2 p-4 border border-white/5 bg-black/40 rounded-sm relative">
                                                 {createForm.thumbnail && (

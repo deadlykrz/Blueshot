@@ -114,7 +114,7 @@ app.use(cors({
 
 app.use(express.json());
 app.use(session({
-    secret: process.env.SESSION_SECRET || 'sentinel-prime-secret',
+    secret: process.env.SESSION_SECRET || 'blueshot-prime-secret',
     resave: false,
     saveUninitialized: false
 }));
@@ -519,7 +519,7 @@ app.post('/api/guild/:guildId/welcomer/test', async (req, res) => {
         };
 
         // Fetch real-time data from Discord REST API for the test
-        let realGuildName = 'Sentinel Test Server';
+        let realGuildName = 'Blueshot Test Server';
         let realMemberCount = 1337;
         let realIcon = null;
 
@@ -1201,7 +1201,7 @@ app.get('/api/music/search', async (req, res) => {
 // PRODUCTION STATIC SERVING (For VPS/Hosting)
 // ---------------------------------------------------------
 const frontendPath = path.resolve(__dirname, '../frontend/dist');
-console.log(`[SENTINEL] Serving frontend from: ${frontendPath}`);
+console.log(`[BLUESHOT] Serving frontend from: ${frontendPath}`);
 app.use(express.static(frontendPath));
 
 // Catch-all route for React Router (must be LAST)

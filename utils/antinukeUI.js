@@ -17,17 +17,17 @@ function buildDashboardContainer(guild, settings) {
     const builder = new ContainerBuilder()
         .addTextDisplayComponents(
             new TextDisplayBuilder().setContent('## <:antinuke:1562730550765158432>__SECURITY DASHBOARD__<:antinuke:1562730550765158432>'),
-            new TextDisplayBuilder().setContent('-# <a:953907590004355103:1562832287928942733>__***manage your server\'s security system***__<a:953907590004355103:1562832287928942733>\n```diff\n+ Your Ultimate Security Choice\n+ Powered By Atomic Development\n```')
+            new TextDisplayBuilder().setContent('-# <a:953907590004355103:1562832287928942733>__***manage your server\'s security system***__<a:953907590004355103:1562832287928942733>\n```diff\n+ Your Ultimate Security Choice\n+ Powered By Ferox Development\n```')
         )
         .addSeparatorComponents(new SeparatorBuilder().setDivider(true).setSpacing(SeparatorSpacingSize.Small))
         .addTextDisplayComponents(new TextDisplayBuilder().setContent(
             `### ${space}${space}${space}   ${head}__STASTICS__${head}\n` +
-            `> \`\`Security Status  \`\` ${arrow}[\`${enabled ? 'ENABLED' : 'DISABLED'}\`](https://discord.gg/cxe) ${state(enabled)}\n` +
-            `> \`\`Panicmode Status \`\` ${arrow}[\`${panic ? 'ENABLED' : 'DISABLED'}\`](https://discord.gg/cxe) ${state(panic)}\n` +
-            `> \`\`Autorecovery     \`\` ${arrow}[\`${recovery ? 'ENABLED' : 'DISABLED'}\`](https://discord.gg/cxe) ${state(recovery)}\n` +
-            `> \`\`Modules Enabled  \`\` ${arrow}[\`${activeModules}/${totalModules}\`](https://discord.gg/cxe) ${state(activeModules > 0)}\n` +
+            `> \`\`Security Status  \`\` ${arrow}[\`${enabled ? 'ENABLED' : 'DISABLED'}\`](https://discord.gg/3HYkqmuVth) ${state(enabled)}\n` +
+            `> \`\`Panicmode Status \`\` ${arrow}[\`${panic ? 'ENABLED' : 'DISABLED'}\`](https://discord.gg/3HYkqmuVth) ${state(panic)}\n` +
+            `> \`\`Autorecovery     \`\` ${arrow}[\`${recovery ? 'ENABLED' : 'DISABLED'}\`](https://discord.gg/3HYkqmuVth) ${state(recovery)}\n` +
+            `> \`\`Modules Enabled  \`\` ${arrow}[\`${activeModules}/${totalModules}\`](https://discord.gg/3HYkqmuVth) ${state(activeModules > 0)}\n` +
             `### ${space}${space}${space}${head}__PUNISHMENT__${head}\n` +
-            `> \`\`Punishment       \`\` ${arrow} [\`${(settings.punishment || 'ban').toUpperCase()}\`](https://discord.gg/cxe) <:moderator:1562737904969584731>\n` +
+            `> \`\`Punishment       \`\` ${arrow} [\`${(settings.punishment || 'ban').toUpperCase()}\`](https://discord.gg/3HYkqmuVth) <:moderator:1562737904969584731>\n` +
             `### ${space}${space}${space}${head}__MODULES__${head}\n` +
             Object.entries(protections).map(([key, value]) => {
                 const names = {
@@ -37,7 +37,7 @@ function buildDashboardContainer(guild, settings) {
                     automod_protection: 'AUTOMOD SECURITY', guild_events: 'GUILD EVENTS', thread_protection: 'THREAD SECURITY',
                     invite_protection: 'INVITE SECURITY', everyone_ping: 'MASS PING', member_prune: 'MEMBER PRUNE'
                 };
-                return `> [**${names[key] || key.replace(/_/g, ' ').toUpperCase()}**](https://discord.gg/cxe) ${state(value)}`;
+                return `> [**${names[key] || key.replace(/_/g, ' ').toUpperCase()}**](https://discord.gg/3HYkqmuVth) ${state(value)}`;
             }).join('\n')
         ))
         .addSeparatorComponents(new SeparatorBuilder().setDivider(true).setSpacing(SeparatorSpacingSize.Small));

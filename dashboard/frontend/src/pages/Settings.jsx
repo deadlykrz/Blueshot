@@ -302,7 +302,7 @@ const Settings = () => {
             </div>
 
             <div className="pt-6 border-t border-white/5">
-              <h4 className="text-xs font-black uppercase tracking-widest font-['Orbitron'] mb-2">Sentinel Premium</h4>
+              <h4 className="text-xs font-black uppercase tracking-widest font-['Orbitron'] mb-2">Blueshot Premium</h4>
               <p className="text-[10px] text-gray-600 font-bold uppercase">Status: <span className="text-gray-500">Not active, </span> <a href="#" className="text-primary hover:underline">get it on Premium</a></p>
             </div>
           </div>

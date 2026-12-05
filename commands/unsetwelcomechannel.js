@@ -18,7 +18,7 @@ module.exports = {
         const { SeparatorBuilder, SeparatorSpacingSize } = require('discord.js');
         const success = new ContainerBuilder()
             .addTextDisplayComponents(
-                new TextDisplayBuilder().setContent(`## Sentinel join logger`),
+                new TextDisplayBuilder().setContent(`## Blueshot join logger`),
                 new TextDisplayBuilder().setContent(`Invite Join logging has been disabled.`)
             )
             .addSeparatorComponents(new SeparatorBuilder().setDivider(true).setSpacing(SeparatorSpacingSize.Small))

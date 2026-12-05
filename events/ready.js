@@ -145,7 +145,7 @@ module.exports = {
         setTimeout(performCleanup, 10000);
         setInterval(performCleanup, 43200000); // 12 Hours
 
-        // --- AUTOMATED BACKUP SYSTEM (Sentinel Guardian) ---
+        // --- AUTOMATED BACKUP SYSTEM (Blueshot Guardian) ---
         const BackupManager = require('../utils/backup');
         const AntiNuke = require('../utils/antinuke');
 

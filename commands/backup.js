@@ -69,7 +69,7 @@ module.exports = {
 
 async function createBackup() {
     const rootDir = process.cwd();
-    const backupPath = path.join(rootDir, `sentinel_backup_${Date.now()}.zip`);
+    const backupPath = path.join(rootDir, `blueshot_backup_${Date.now()}.zip`);
 
     const output = fs.createWriteStream(backupPath);
     const archive = archiver('zip', { zlib: { level: 9 } });

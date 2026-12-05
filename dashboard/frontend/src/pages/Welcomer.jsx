@@ -40,7 +40,7 @@ const Welcomer = () => {
 
   const [channels, setChannels] = useState([]);
   const [roles, setRoles] = useState([]);
-  const [guildInfo, setGuildInfo] = useState({ name: 'Sentinel Elite', memberCount: '1,337' });
+  const [guildInfo, setGuildInfo] = useState({ name: 'Blueshot Elite', memberCount: '1,337' });
 
   const currentSlot = slots[activeSlot] || defaultSlot;
 
@@ -362,7 +362,7 @@ const Welcomer = () => {
                 Additional arrival sequences are reserved for <span className="text-primary">The Blueshot Premium</span> servers.
               </p>
               <a
-                href="https://discord.gg/cxe"
+                href="https://discord.gg/3HYkqmuVth"
                 target="_blank"
                 className="inline-block px-10 py-4 bg-primary text-black font-black uppercase tracking-widest text-[10px] font-['Orbitron'] shadow-neon hover:scale-105 transition-all"
                 style={{ clipPath: 'polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px)' }}
@@ -558,10 +558,10 @@ const Welcomer = () => {
                     {currentSlot.message && (
                       <p className="text-xs text-gray-300 font-medium font-['Rajdhani'] leading-relaxed whitespace-pre-wrap mb-4">
                         {currentSlot.message
-                          .replace(/{user}/g, 'Sentinel_User')
-                          .replace(/{server}/g, 'Sentinel Elite')
+                          .replace(/{user}/g, 'Blueshot_User')
+                          .replace(/{server}/g, 'Blueshot Elite')
                           .replace(/{memberCount}/g, '1,337')
-                          .replace(/{mention}/g, '@Sentinel_User')
+                          .replace(/{mention}/g, '@Blueshot_User')
                         }
                       </p>
                     )}
@@ -572,23 +572,23 @@ const Welcomer = () => {
                           <div className="space-y-2">
                             {currentSlot.embed.title && <h4 className="text-[13px] font-black text-white tracking-wider">
                               {currentSlot.embed.title
-                                .replace(/{user}/gi, 'Sentinel_User')
+                                .replace(/{user}/gi, 'Blueshot_User')
                                 .replace(/{server}/gi, guildInfo.name)
                                 .replace(/{memberCount}/gi, guildInfo.memberCount)
                               }
                             </h4>}
                             {currentSlot.embed.description && <p className="text-[12px] text-gray-400 font-medium leading-relaxed whitespace-pre-wrap">
                               {currentSlot.embed.description
-                                .replace(/{user}/gi, 'Sentinel_User')
+                                .replace(/{user}/gi, 'Blueshot_User')
                                 .replace(/{server}/gi, guildInfo.name)
                                 .replace(/{memberCount}/gi, guildInfo.memberCount)
-                                .replace(/{mention}/gi, '@Sentinel_User')
+                                .replace(/{mention}/gi, '@Blueshot_User')
                               }
                             </p>}
                           </div>
                           {currentSlot.embed.thumbnail !== 'none' && (
                             <div className="w-16 h-16 bg-white/5 flex-shrink-0">
-                              <img src={currentSlot.embed.thumbnail === 'user' ? 'https://api.dicebear.com/7.x/avataaars/svg?seed=Sentinel' : 'https://cdn.discordapp.com/embed/avatars/0.png'} className="w-full h-full object-cover opacity-50" />
+                              <img src={currentSlot.embed.thumbnail === 'user' ? 'https://api.dicebear.com/7.x/avataaars/svg?seed=Blueshot' : 'https://cdn.discordapp.com/embed/avatars/0.png'} className="w-full h-full object-cover opacity-50" />
                             </div>
                           )}
                         </div>
@@ -599,8 +599,8 @@ const Welcomer = () => {
                         )}
                         {currentSlot.embed?.footer && <p className="mt-4 pt-4 border-t border-white/5 text-[10px] font-black text-gray-600 tracking-[0.2em]">
                           {currentSlot.embed.footer
-                            .replace(/{user}/gi, 'Sentinel_User')
-                            .replace(/{server}/gi, 'Sentinel Elite')
+                            .replace(/{user}/gi, 'Blueshot_User')
+                            .replace(/{server}/gi, 'Blueshot Elite')
                             .replace(/{memberCount}/gi, '1,337')
                           } • Today at 12:00 PM</p>}
                       </div>

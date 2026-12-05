@@ -106,7 +106,7 @@ const PremiumShield = ({ children, guildId }) => {
 
         <div className="flex flex-col sm:flex-row gap-4">
           <a
-            href="https://discord.gg/cxe"
+            href="https://discord.gg/3HYkqmuVth"
             target="_blank"
             rel="noopener noreferrer"
             className="px-10 py-4 bg-primary text-black font-black uppercase tracking-widest text-xs font-['Orbitron'] shadow-neon hover:scale-105 transition-all"
@@ -218,7 +218,7 @@ const App = () => {
             </div>
             <div>
               <h1 className="text-xl font-black font-['Orbitron'] tracking-tighter leading-none text-white uppercase">
-                {botUser?.global_name || botUser?.username || 'SENTINEL'}
+                {botUser?.global_name || botUser?.username || 'BLUESHOT'}
               </h1>
               <span className="text-[10px] font-bold text-primary tracking-[0.3em] uppercase opacity-80">
                 PRIME CORE

@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start": "node sentinel.js",
+     "start": "node blueshot.js",
     "build": "npm run --prefix dashboard/frontend build",
     "deploy": "node deploy-commands.js",
     "dashboard:backend": "node dashboard/backend/server.js",

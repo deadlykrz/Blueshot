@@ -54,7 +54,7 @@ module.exports = {
                 new ActionRowBuilder().addComponents(
                     new ButtonBuilder()
                         .setLabel('Get Prime')
-                        .setURL('https://discord.gg/cxe')
+                        .setURL('https://discord.gg/3HYkqmuVth')
                         .setStyle(ButtonStyle.Link),
                     new ButtonBuilder()
                         .setCustomId('premium_status_check')

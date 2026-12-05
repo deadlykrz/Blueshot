@@ -4,15 +4,15 @@
  * The BlueShot application emoji uploader.
  * Run once before starting index.js: node emoji_uploader.js
  *
- * Scans the project's source files for custom Discord emoji markup, downloads
- * the referenced emoji assets, uploads them to this application's emoji list,
- * and rewrites old emoji IDs/names to the new application emoji references.
- * Existing application emojis with matching names are reused on reruns.
+ * Scans project source files and every accessible guild's emoji catalog,
+ * uploads missing emojis to this application's emoji list, and rewrites
+ * recognized source references. Existing application emojis are reused.
  */
 
 require('dotenv').config();
 const fs = require('node:fs');
 const path = require('node:path');
+const { Client, Events, GatewayIntentBits } = require('discord.js');
 
 const ROOT = __dirname;
 const TOKEN = process.env.TOKEN;
@@ -33,19 +33,31 @@ const headers = { Authorization: `Bot ${TOKEN}`, 'Content-Type': 'application/js
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 
 async function api(method, route, body) {
-  const response = await fetch(`${API}${route}`, {
-    method,
-    headers,
-    ...(body === undefined ? {} : { body: JSON.stringify(body) })
-  });
-  const text = await response.text();
-  let data = null;
-  try { data = text ? JSON.parse(text) : null; } catch {}
-  if (!response.ok) {
-    const message = data?.message || text || response.statusText;
-    throw new Error(`${method} ${route} failed (${response.status}): ${message}`);
+  let retries = 0;
+  while (true) {
+    const response = await fetch(`${API}${route}`, {
+      method,
+      headers,
+      ...(body === undefined ? {} : { body: JSON.stringify(body) })
+    });
+    const text = await response.text();
+    let data = null;
+    try { data = text ? JSON.parse(text) : null; } catch {}
+    if (response.status === 429 && retries < 5) {
+      const retryValue = data?.retry_after ?? response.headers.get('retry-after');
+      const retryAfter = retryValue == null ? NaN : Number(retryValue) * 1000;
+      if (Number.isFinite(retryAfter) && retryAfter >= 0) {
+        await sleep(retryAfter);
+        retries++;
+        continue;
+      }
+    }
+    if (!response.ok) {
+      const message = data?.message || text || response.statusText;
+      throw new Error(`${method} ${route} failed (${response.status}): ${message}`);
+    }
+    return data;
   }
-  return data;
 }
 
 function walk(dir, files = []) {
@@ -77,6 +89,46 @@ function uniqueName(base, used) {
   }
 }
 
+async function collectAccessibleEmojis() {
+  const client = new Client({ intents: [GatewayIntentBits.Guilds] });
+  try {
+    await new Promise((resolve, reject) => {
+      client.once(Events.ClientReady, resolve);
+      client.login(TOKEN).catch(reject);
+    });
+
+    const guilds = new Map(client.guilds.cache);
+    if (SOURCE_EMOJI_GUILD_ID && !guilds.has(SOURCE_EMOJI_GUILD_ID)) {
+      try {
+        const guild = await client.guilds.fetch(SOURCE_EMOJI_GUILD_ID);
+        guilds.set(guild.id, guild);
+      } catch (error) {
+        console.warn(`[Emoji Uploader] Could not access EMOJI_GUILD_ID: ${error.message}`);
+      }
+    }
+
+    const emojis = new Map();
+    for (const guild of guilds.values()) {
+      try {
+        const guildEmojis = await guild.emojis.fetch();
+        for (const emoji of guildEmojis.values()) {
+          emojis.set(emoji.id, {
+            id: emoji.id,
+            name: emoji.name,
+            animated: emoji.animated
+          });
+        }
+      } catch (error) {
+        console.warn(`[Emoji Uploader] Could not read emojis from ${guild.name}: ${error.message}`);
+      }
+    }
+    console.log(`[Emoji Uploader] Read emoji catalogs from ${guilds.size} accessible guilds.`);
+    return emojis;
+  } finally {
+    client.destroy();
+  }
+}
+
 async function downloadEmoji(id, animated) {
   const extensions = animated ? ['gif', 'png'] : ['png', 'gif', 'webp'];
   let lastError;
@@ -96,7 +148,7 @@ async function downloadEmoji(id, animated) {
 async function main() {
   const files = walk(ROOT);
   const content = new Map();
-  const emojiRefs = new Map();
+  const sourceEmojiRefs = new Map();
   const markupPattern = /<(a?):([A-Za-z0-9_]{2,32}):(\d{17,20})>/g;
 
   for (const file of files) {
@@ -105,36 +157,23 @@ async function main() {
     content.set(file, source);
     for (const match of source.matchAll(markupPattern)) {
       const [, animatedMark, name, id] = match;
-      const current = emojiRefs.get(id) || { id, name, animated: animatedMark === 'a' };
+      const current = sourceEmojiRefs.get(id) || { id, name, animated: animatedMark === 'a' };
       if (!current.name && name) current.name = name;
       if (animatedMark === 'a') current.animated = true;
-      emojiRefs.set(id, current);
+      sourceEmojiRefs.set(id, current);
     }
+  }
+
+  const emojiRefs = new Map(sourceEmojiRefs);
+  for (const emoji of (await collectAccessibleEmojis()).values()) {
+    emojiRefs.set(emoji.id, { ...sourceEmojiRefs.get(emoji.id), ...emoji });
   }
 
   if (!emojiRefs.size) {
-    console.log('[Emoji Uploader] No custom emoji markup found. Nothing to upload.');
+    console.log('[Emoji Uploader] No source or accessible guild emojis found. Nothing to upload.');
     return;
   }
-  console.log(`[Emoji Uploader] Found ${emojiRefs.size} unique custom emoji IDs across ${files.length} source files.`);
-
-  // Prefer the source guild's metadata when available; CDN download still works without it.
-  if (SOURCE_EMOJI_GUILD_ID) {
-    try {
-      const guildEmojis = await api('GET', `/guilds/${SOURCE_EMOJI_GUILD_ID}/emojis`);
-      const byId = new Map(guildEmojis.map(emoji => [emoji.id, emoji]));
-      for (const [id, ref] of emojiRefs) {
-        const sourceEmoji = byId.get(id);
-        if (sourceEmoji) {
-          ref.name = sourceEmoji.name || ref.name;
-          ref.animated = Boolean(sourceEmoji.animated);
-        }
-      }
-      console.log(`[Emoji Uploader] Read ${guildEmojis.length} source-guild emoji records.`);
-    } catch (error) {
-      console.warn(`[Emoji Uploader] Could not read EMOJI_GUILD_ID; will use source names/CDN instead: ${error.message}`);
-    }
-  }
+  console.log(`[Emoji Uploader] Found ${emojiRefs.size} unique emojis across ${files.length} source files and accessible guilds.`);
 
   let existing = await api('GET', `/applications/${APPLICATION_ID}/emojis`);
   const existingByName = new Map((existing.items || existing || []).map(emoji => [emoji.name, emoji]));
@@ -187,6 +226,7 @@ async function main() {
   for (const [file, original] of content) {
     let updated = original;
     for (const [oldId, entry] of Object.entries(mapping)) {
+      if (!sourceEmojiRefs.has(oldId)) continue;
       const markup = new RegExp(`<a?:[A-Za-z0-9_]{2,32}:${oldId}>`, 'g');
       updated = updated.replace(markup, `<${entry.animated ? 'a' : ''}:${entry.newName}:${entry.newId}>`);
       // Also update bare IDs in code that stores custom emoji IDs separately from their markup.

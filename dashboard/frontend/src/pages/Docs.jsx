@@ -84,7 +84,7 @@ const Docs = ({ botUser }) => {
           {/* CTA */}
           <div className="flex flex-col sm:flex-row gap-4 w-full">
             <a
-              href="https://discord.gg/cxe"
+              href="https://discord.gg/3HYkqmuVth"
               target="_blank"
               rel="noopener noreferrer"
               className="flex-1 py-4 bg-primary text-black hover:scale-[1.02] font-black uppercase tracking-[0.2em] text-[10px] font-['Orbitron'] transition-all shadow-neon flex items-center justify-center gap-2"
@@ -106,7 +106,7 @@ const Docs = ({ botUser }) => {
       </div>
 
       <p className="mt-8 text-[9px] font-black uppercase tracking-widest text-gray-600 font-['Orbitron']">
-        © {new Date().getFullYear()} Sentinel Core — Documentation In Progress
+        © {new Date().getFullYear()} Blueshot Core — Documentation In Progress
       </p>
     </div>
   );

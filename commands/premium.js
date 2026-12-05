@@ -47,7 +47,7 @@ module.exports = {
 
             const buttons = [];
             if (!guildPremium || !userPremium) {
-                buttons.push(new ButtonBuilder().setLabel('Get Premium').setStyle(ButtonStyle.Link).setURL('https://discord.gg/cxe'));
+                buttons.push(new ButtonBuilder().setLabel('Get Premium').setStyle(ButtonStyle.Link).setURL('https://discord.gg/3HYkqmuVth'));
             }
             buttons.push(new ButtonBuilder().setCustomId('premium_status_check').setLabel('Refresh Status').setStyle(ButtonStyle.Secondary));
 
@@ -236,7 +236,7 @@ module.exports = {
 
         const row = new ActionRowBuilder().addComponents(
             new ButtonBuilder().setCustomId('premium_status_check').setLabel('Check Status').setStyle(ButtonStyle.Primary),
-            new ButtonBuilder().setLabel('Get Premium').setStyle(ButtonStyle.Link).setURL('https://discord.gg/cxe')
+            new ButtonBuilder().setLabel('Get Premium').setStyle(ButtonStyle.Link).setURL('https://discord.gg/3HYkqmuVth')
         );
 
         con.addActionRowComponents(row);

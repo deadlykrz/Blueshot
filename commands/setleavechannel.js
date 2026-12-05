@@ -31,7 +31,7 @@ module.exports = {
         const { SeparatorBuilder, SeparatorSpacingSize } = require('discord.js');
         const success = new ContainerBuilder()
             .addTextDisplayComponents(
-                new TextDisplayBuilder().setContent(`## Sentinel leave logger`),
+                new TextDisplayBuilder().setContent(`## Blueshot leave logger`),
                 new TextDisplayBuilder().setContent(`The Departure Channel Has Been Set To <#${channel.id}> !\nAll Leaves Will Now Go There!`)
             )
             .addSeparatorComponents(new SeparatorBuilder().setDivider(true).setSpacing(SeparatorSpacingSize.Small))

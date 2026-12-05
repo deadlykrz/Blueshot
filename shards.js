@@ -62,14 +62,13 @@ async function start() {
                 process.stdout.write('\x1Bc');
 
                 console.log(`${purple}
-   _____ ______ _   _ _______ _____ _   _ ______ _      
-  / ____|  ____| \\ | |__   __|_   _| \\ | |  ____| |     
- | (___ | |__  |  \\| |  | |    | | |  \\| | |__  | |     
-  \\___ \\|  __| | . \` |  | |    | | | . \` |  __| | |     
-  ____) | |____| |\\  |  | |   _| |_| |\\  | |____| |____ 
- |_____/|______|_| \\_|  |_|  |_____|_| \\_|______|______|
-                                                         
-  >> SENTINEL NEURAL CORE: ONLINE & SYNCED${reset}`);
+  BBBBB   L      U   U  EEEEE  SSSS  H   H  OOOO  TTTTT
+  B   B   L      U   U  E     S      H   H O    O   T
+  BBBBB   L      U   U  EEEE   SSS   HHHHH O    O   T
+  B   B   L      U   U  E         S  H   H O    O   T
+  BBBBB   LLLLL   UUU   EEEEE SSSS   H   H  OOOO    T
+
+  >> BLUESHOT: ONLINE & SYNCED${reset}`);
                 console.log(`${cyan}${line}${line}${reset}`);
                 console.log(`${green}» Bot Username:${reset}  ${botTag}`);
                 console.log(`${green}» Client ID:${reset}     ${botId}`);

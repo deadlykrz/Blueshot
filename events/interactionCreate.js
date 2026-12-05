@@ -105,7 +105,7 @@ module.exports = {
                         );
 
                     const row = new ActionRowBuilder().addComponents(
-                        new ButtonBuilder().setLabel('Get Premium').setStyle(ButtonStyle.Link).setURL('https://discord.gg/cxe'), // Updated support URL
+                        new ButtonBuilder().setLabel('Get Premium').setStyle(ButtonStyle.Link).setURL('https://discord.gg/3HYkqmuVth'), // Updated support URL
                         new ButtonBuilder().setLabel('Premium Status').setCustomId('premium_status_check').setStyle(ButtonStyle.Secondary)
                     );
 
@@ -1009,7 +1009,7 @@ module.exports = {
 
                 const buttons = [];
                 if (!guildPremium || !userPremium) {
-                    buttons.push(new ButtonBuilder().setLabel('Get Premium').setStyle(ButtonStyle.Link).setURL('https://discord.gg/cxe'));
+                    buttons.push(new ButtonBuilder().setLabel('Get Premium').setStyle(ButtonStyle.Link).setURL('https://discord.gg/3HYkqmuVth'));
                 }
                 buttons.push(new ButtonBuilder().setCustomId('premium_status_check').setLabel('Refresh Status').setStyle(ButtonStyle.Secondary));
 
@@ -1380,7 +1380,7 @@ module.exports = {
                             );
 
                         const row = new ActionRowBuilder().addComponents(
-                            new ButtonBuilder().setLabel('Get Premium').setStyle(ButtonStyle.Link).setURL('https://discord.gg/cxe'),
+                            new ButtonBuilder().setLabel('Get Premium').setStyle(ButtonStyle.Link).setURL('https://discord.gg/3HYkqmuVth'),
                             new ButtonBuilder().setLabel('Premium Status').setCustomId('premium_status_check').setStyle(ButtonStyle.Secondary)
                         );
 
@@ -1840,7 +1840,7 @@ module.exports = {
                     const { SeparatorBuilder, SeparatorSpacingSize } = require('discord.js');
                     const success = new ContainerBuilder()
                         .addTextDisplayComponents(
-                            new TextDisplayBuilder().setContent(`## Sentinel join logger`),
+                            new TextDisplayBuilder().setContent(`## Blueshot join logger`),
                             new TextDisplayBuilder().setContent(`Join message has been reset to default.`)
                         )
                         .addSeparatorComponents(new SeparatorBuilder().setDivider(true).setSpacing(SeparatorSpacingSize.Small))
@@ -1864,7 +1864,7 @@ module.exports = {
                     const { SeparatorBuilder, SeparatorSpacingSize } = require('discord.js');
                     const success = new ContainerBuilder()
                         .addTextDisplayComponents(
-                            new TextDisplayBuilder().setContent(`## Sentinel leave logger`),
+                            new TextDisplayBuilder().setContent(`## Blueshot leave logger`),
                             new TextDisplayBuilder().setContent(`Leave message has been reset to default.`)
                         )
                         .addSeparatorComponents(new SeparatorBuilder().setDivider(true).setSpacing(SeparatorSpacingSize.Small))

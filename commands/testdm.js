@@ -35,7 +35,7 @@ module.exports = {
                 { type: 14, style: 1 }, // Divider
                 {
                     type: 10,
-                    content: '> Need Help, Want To Chat, Just Hangout?\n> Join Our **[Support Server](https://discord.gg/cxe)** Today and Get the chance to Win **Premium**!'
+                    content: '> Need Help, Want To Chat, Just Hangout?\n> Join Our **[Support Server](https://discord.gg/3HYkqmuVth)** Today and Get the chance to Win **Premium**!'
                 },
                 { type: 14, style: 1 }, // Divider
                 {
@@ -43,7 +43,7 @@ module.exports = {
                     components: [
                         new ButtonBuilder()
                             .setLabel('Support Server')
-                            .setURL('https://discord.gg/cxe')
+                            .setURL('https://discord.gg/3HYkqmuVth')
                             .setStyle(ButtonStyle.Link)
                             .toJSON()
                     ]

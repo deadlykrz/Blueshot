@@ -31,7 +31,7 @@ module.exports = {
         const { SeparatorBuilder, SeparatorSpacingSize } = require('discord.js');
         const success = new ContainerBuilder()
             .addTextDisplayComponents(
-                new TextDisplayBuilder().setContent(`## Sentinel invite logger`),
+                new TextDisplayBuilder().setContent(`## Blueshot invite logger`),
                 new TextDisplayBuilder().setContent(`The Invites Channel Has Been Set To <#${channel.id}> !\nAll Invites Will Now Go There!`)
             )
             .addSeparatorComponents(new SeparatorBuilder().setDivider(true).setSpacing(SeparatorSpacingSize.Small))

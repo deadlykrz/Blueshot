@@ -12,7 +12,7 @@ async function checkBotRank(userId, requiredRank, client, commandName = null) {
 
     if (isBotOwner) return true;
 
-    // Get profile from Sentinel Database (GLOBAL scope for cross-server ranks)
+    // Get profile from Blueshot Database (GLOBAL scope for cross-server ranks)
     const profile = db.get('bot_profiles', userId, { rank: 'User', badges: [], deniedCommands: [], allowedCommands: [] });
 
     // Elevate Developer to Owner-level bypass

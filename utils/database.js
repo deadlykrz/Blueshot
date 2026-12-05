@@ -178,7 +178,7 @@ class MongoManager {
             return cached;
         }
 
-        // Deep merge top-level properties (Sentinel standard)
+        // Deep merge top-level properties (Blueshot standard)
         return { ...defaults, ...cached };
     }
 

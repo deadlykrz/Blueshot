@@ -114,7 +114,7 @@ module.exports = {
                             );
 
                         const rowPrem = new ActionRowBuilder().addComponents(
-                            new ButtonBuilder().setLabel('Get Premium').setStyle(ButtonStyle.Link).setURL('https://discord.gg/cxe'),
+                            new ButtonBuilder().setLabel('Get Premium').setStyle(ButtonStyle.Link).setURL('https://discord.gg/3HYkqmuVth'),
                             new ButtonBuilder().setLabel('Premium Status').setCustomId('premium_status_check').setStyle(ButtonStyle.Secondary)
                         );
 

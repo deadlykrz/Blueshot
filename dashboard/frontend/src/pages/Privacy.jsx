@@ -22,7 +22,7 @@ const PrivacyPolicy = ({ botUser }) => {
               <Shield size={20} className="text-black" />
             </div>
             <span className="text-xl font-black font-['Orbitron'] tracking-wider uppercase text-white">
-              {botUser?.global_name || botUser?.username || 'SENTINEL'} PRIVACY POLICY
+              {botUser?.global_name || botUser?.username || 'BLUESHOT'} PRIVACY POLICY
             </span>
           </div>
 

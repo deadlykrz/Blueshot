@@ -455,7 +455,7 @@ const About = ({ user }) => {
             <h4 className="text-xs font-black font-['Orbitron'] tracking-[0.2em] text-white uppercase">Support</h4>
             <ul className="space-y-3 font-bold uppercase tracking-wider text-sm font-['Rajdhani']">
               <li>
-                <a href="https://discord.gg/cxe" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-primary transition-colors">
+                <a href="https://discord.gg/3HYkqmuVth" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-primary transition-colors">
                   <Users size={14} className="text-primary/60" />
                   Support Server
                 </a>
@@ -473,7 +473,7 @@ const About = ({ user }) => {
                 </a>
               </li>
               <li>
-                <a href="https://discord.gg/cxe" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-primary transition-colors">
+                <a href="https://discord.gg/3HYkqmuVth" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-primary transition-colors">
                   <MessageSquare size={14} className="text-primary/60" />
                   Contact Us
                 </a>
@@ -520,14 +520,14 @@ const About = ({ user }) => {
           </button>
 
           <div className="flex flex-col md:flex-row items-center gap-4 text-xs font-bold uppercase tracking-widest font-['Rajdhani']">
-            <span>© {new Date().getFullYear()} Sentinel Core. All rights reserved.</span>
+            <span>© {new Date().getFullYear()} Blueshot Core. All rights reserved.</span>
             <span className="hidden md:inline text-white/10">|</span>
             <div className="flex items-center gap-3">
               <a href="/terms" className="hover:text-primary transition-colors">Terms</a>
               <span className="text-white/10">•</span>
               <a href="/privacy" className="hover:text-primary transition-colors">Privacy</a>
               <span className="text-white/10">•</span>
-              <a href="https://discord.gg/cxe" className="hover:text-primary transition-colors">Support</a>
+              <a href="https://discord.gg/3HYkqmuVth" className="hover:text-primary transition-colors">Support</a>
             </div>
           </div>
         </div>

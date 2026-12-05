@@ -110,7 +110,7 @@ const Logs = () => {
                 className={`px-6 py-3 font-black uppercase tracking-[0.2em] text-[10px] transition-all border ${activeTab === 'bot' ? 'bg-primary text-black border-primary' : 'bg-transparent text-gray-500 border-white/10 hover:border-white/20'}`}
                 style={{ clipPath: 'polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px)' }}
             >
-                Sentinel Core
+                Blueshot Core
             </button>
             <button 
                 onClick={() => setActiveTab('discord')}

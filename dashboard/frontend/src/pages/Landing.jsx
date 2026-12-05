@@ -254,7 +254,7 @@ const Landing = ({ user, onAuthCheck }) => {
                 )}
               </div>
               <span className="text-xs lg:text-sm font-black font-['Orbitron'] tracking-wider uppercase text-white hover:text-primary transition-colors cursor-pointer">
-                {botUser?.global_name || botUser?.username || 'SENTINEL'}
+                {botUser?.global_name || botUser?.username || 'BLUESHOT'}
               </span>
             </div>
 
@@ -440,7 +440,7 @@ const Landing = ({ user, onAuthCheck }) => {
         <div className="max-w-6xl mx-auto space-y-16">
           <div className="text-center space-y-4">
             <h2 className="text-2xl lg:text-4xl font-black font-['Orbitron'] uppercase tracking-wider text-white">
-              Sentinel <span className="text-primary">Premium</span>
+              Blueshot <span className="text-primary">Premium</span>
             </h2>
             <p className="text-xs text-gray-500 font-bold uppercase tracking-[0.2em] max-w-lg mx-auto">
               Upgrade your defenses to military-grade protection.
@@ -478,7 +478,7 @@ const Landing = ({ user, onAuthCheck }) => {
 
                 <div className="space-y-4">
                   <a
-                    href="https://discord.gg/cxe"
+                    href="https://discord.gg/3HYkqmuVth"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full py-4 bg-primary text-black hover:bg-primary/95 hover:scale-[1.02] font-black uppercase tracking-[0.2em] text-[10px] font-['Orbitron'] transition-all shadow-neon flex items-center justify-center"
@@ -487,7 +487,7 @@ const Landing = ({ user, onAuthCheck }) => {
                     Deploy Prime Ultra
                   </a>
                   <p className="text-center text-[9px] text-gray-500 font-bold uppercase tracking-widest">
-                    Need standard defenses? Sentinel Basic is $0 forever.
+                    Need standard defenses? Blueshot Basic is $0 forever.
                   </p>
                 </div>
               </div>
@@ -523,7 +523,7 @@ const Landing = ({ user, onAuthCheck }) => {
                 </div>
 
                 <div className="text-[9px] text-gray-500 font-bold uppercase tracking-widest border-t border-white/5 pt-4 flex justify-between">
-                  <span>SYSTEM: Sentinel Core V2.0</span>
+                  <span>SYSTEM: Blueshot Core V2.0</span>
                   <span>ENCRYPTED SECURE LINK</span>
                 </div>
               </div>
@@ -616,7 +616,7 @@ const Landing = ({ user, onAuthCheck }) => {
             <h4 className="text-xs font-black font-['Orbitron'] tracking-[0.2em] text-white uppercase">Support</h4>
             <ul className="space-y-3 font-bold uppercase tracking-wider text-sm font-['Rajdhani']">
               <li>
-                <a href="https://discord.gg/cxe" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-primary transition-colors">
+                <a href="https://discord.gg/3HYkqmuVth" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-primary transition-colors">
                   <Users size={14} className="text-primary/60" />
                   Support Server
                 </a>
@@ -634,7 +634,7 @@ const Landing = ({ user, onAuthCheck }) => {
                 </a>
               </li>
               <li>
-                <a href="https://discord.gg/cxe" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-primary transition-colors">
+                <a href="https://discord.gg/3HYkqmuVth" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-primary transition-colors">
                   <MessageSquare size={14} className="text-primary/60" />
                   Contact Us
                 </a>
@@ -683,14 +683,14 @@ const Landing = ({ user, onAuthCheck }) => {
           </button>
 
           <div className="flex flex-col md:flex-row items-center gap-4 text-xs font-bold uppercase tracking-widest font-['Rajdhani']">
-            <span>© {new Date().getFullYear()} Sentinel Core. All rights reserved.</span>
+            <span>© {new Date().getFullYear()} Blueshot Core. All rights reserved.</span>
             <span className="hidden md:inline text-white/10">|</span>
             <div className="flex items-center gap-3">
               <a href="/terms" className="hover:text-primary transition-colors">Terms</a>
               <span className="text-white/10">•</span>
               <a href="/privacy" className="hover:text-primary transition-colors">Privacy</a>
               <span className="text-white/10">•</span>
-              <a href="https://discord.gg/cxe" className="hover:text-primary transition-colors">Support</a>
+              <a href="https://discord.gg/3HYkqmuVth" className="hover:text-primary transition-colors">Support</a>
             </div>
           </div>
         </div>

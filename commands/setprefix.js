@@ -27,7 +27,7 @@ module.exports = {
         const { SeparatorBuilder, SeparatorSpacingSize } = require('discord.js');
         const con = new ContainerBuilder()
             .addTextDisplayComponents(
-                new TextDisplayBuilder().setContent(`## Sentinel prefix manager`),
+                new TextDisplayBuilder().setContent(`## Blueshot prefix manager`),
                 new TextDisplayBuilder().setContent(`The prefix for **${interaction.guild.name}** has been set to \`${newPrefix}\` !\nTry using it now!`)
             )
             .addSeparatorComponents(new SeparatorBuilder().setDivider(true).setSpacing(SeparatorSpacingSize.Small))

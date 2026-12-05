@@ -22,7 +22,7 @@ const TermsOfService = ({ botUser }) => {
               <Shield size={20} className="text-black" />
             </div>
             <span className="text-xl font-black font-['Orbitron'] tracking-wider uppercase text-white">
-              {botUser?.global_name || botUser?.username || 'SENTINEL'} TERMS OF SERVICE
+              {botUser?.global_name || botUser?.username || 'BLUESHOT'} TERMS OF SERVICE
             </span>
           </div>
 

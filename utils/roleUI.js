@@ -14,7 +14,7 @@ const {
 } = require('discord.js');
 
 /**
- * 🎨 Sentinel | Premium Role Intelligence UI (v2.0)
+ * 🎨 Blueshot | Premium Role Intelligence UI (v2.0)
  * Redesigned for maximum aesthetic appeal and intuitive UX.
  */
 

@@ -15,7 +15,7 @@ module.exports = {
         .setDescription('Get the link for the support server'),
 
     async execute(interaction) {
-        const supportLink = 'https://discord.gg/cxe';
+        const supportLink = 'https://discord.gg/3HYkqmuVth';
 
         const con = new ContainerBuilder()
             .addTextDisplayComponents(

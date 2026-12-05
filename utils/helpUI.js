@@ -237,7 +237,7 @@ function buildHelpGallery(url) {
 function buildFooterButtons(client) {
     return new ActionRowBuilder().addComponents(
         new ButtonBuilder().setLabel('Invite').setURL(`https://discord.com/api/oauth2/authorize?client_id=${client?.user?.id || '123'}&permissions=8&scope=bot%20applications.commands`).setStyle(ButtonStyle.Link),
-        new ButtonBuilder().setLabel('Support Server').setURL('https://discord.gg/cxe').setStyle(ButtonStyle.Link),
+        new ButtonBuilder().setLabel('Support Server').setURL('https://discord.gg/3HYkqmuVth').setStyle(ButtonStyle.Link),
         new ButtonBuilder().setLabel('Dashboard').setURL('http://us-2.galactichosting.net:10118/').setStyle(ButtonStyle.Link)
 
     );
@@ -248,7 +248,7 @@ function buildHomeContainer(guildId, client = null) {
     const botSettings = db.get('bot_settings', guildId, { prefixes: [process.env.PREFIX || '?'] });
     const prefix = (botSettings.prefixes || [process.env.PREFIX || '?'])[0];
     const totalCommands = Object.values(categories).reduce((acc, curr) => acc + curr.length, 0);
-    const invite = 'https://discord.gg/cxe';
+    const invite = 'https://discord.gg/3HYkqmuVth';
     const coreLines = [
         ['Antinuke', '<:antinuke:1562730550765158432>', 'Security'],
         ['Automod', '<:automod:1562730552270921749>', 'Automod'],
@@ -277,7 +277,7 @@ function buildHomeContainer(guildId, client = null) {
         `<a:dot:1562742588635611167> **[Current Prefix     ](${invite})**\`:\`[__**${prefix}**__](${invite})\n` +
         `<a:dot:1562742588635611167> **[Current Ping        ](${invite})**\`:\`[__**13ms**__](${invite})\n` +
         `<a:dot:1562742588635611167> **[Total Commands]( ${invite})**\`:\`[__**${totalCommands}**__](${invite})\n` +
-        '```diff\n+ Powered By Atomic Development \n+ Created For Performance \n```\n' +
+        '```diff\n+ Powered By Ferox Development \n+ Created For Performance \n```\n' +
         `### <a:19:1562818753987739798>__𝐂𝐎𝐑𝐄 𝐌𝐎𝐃𝐔𝐋𝐄𝐒__<a:19:1562818753987739798>\n` +
         `${lines(coreLines)}\n` +
         `### <a:19:1562818753987739798>__𝐄𝐗𝐓𝐑𝐀 𝐌𝐎𝐃𝐔𝐋𝐄𝐒__<a:19:1562818753987739798>\n` +
@@ -755,7 +755,7 @@ function buildCategoryContainer(category, primaryPrefix, client = null, page = 0
         ? 'https://cdn.discordapp.com/attachments/1562730459400503367/1562756154197671976/screen-20261022-1421073.gif?ex=6adb2595&is=6ad9d415&hm=d4ef995f36f0e00a5903913f1ef53f1cf0dcf300981c29868904a25b6a6d2466&'
         : 'https://cdn.discordapp.com/attachments/1562730459400503367/1562756153899745310/screen-20261022-1428242.gif?ex=6adb2595&is=6ad9d415&hm=6ac2fb0ddc9461f1643637970429b5c8684c0abf1a2de352c0baa93096743e6d&';
     const categoryContent =
-        `### ${icon} [${categoryTitle} Commands](${ 'https://discord.gg/cxe' }) [\`${cmds.length}\`]\n` +
+        `### ${icon} [${categoryTitle} Commands](${ 'https://discord.gg/3HYkqmuVth' }) [\`${cmds.length}\`]\n` +
         `-# Page ${page + 1}/${totalPages || 1}\n\n` +
         `${cmdList.replace(/\*\*(.*?)\*\*/g, '$1')}`;
 

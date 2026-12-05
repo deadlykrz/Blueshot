@@ -134,7 +134,7 @@ class AutoplayEngine {
                         else if (player.data.activeSource === 'ytmsearch') nextTrack.info.sourceName = 'ytmusic';
                     }
 
-                    nextTrack.info.requester = { username: 'Sentinel Autoplay', id: '0' };
+                    nextTrack.info.requester = { username: 'Blueshot Autoplay', id: '0' };
                     nextTrack.isAutoplay = true; // Mark as dynamically added
                     
                     player.queue.add(nextTrack);

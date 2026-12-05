@@ -187,7 +187,7 @@ const Dashboard = ({ user, botUser }) => {
               </div>
               <div className="flex flex-col">
                 <span className="text-[8px] font-black text-gray-600 uppercase tracking-widest mb-1">Engine</span>
-                <span className="text-xs font-black text-primary uppercase">SentinelX-v4.2</span>
+                <span className="text-xs font-black text-primary uppercase">BlueshotX-v4.2</span>
               </div>
             </div>
             <button

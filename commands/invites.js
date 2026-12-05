@@ -71,7 +71,7 @@ module.exports = {
             )
             .addSectionComponents(section)
             .addTextDisplayComponents(
-                new TextDisplayBuilder().setContent(`> <:info:1562333958090399816> Discover new events [here](https://discord.gg/cxe)!`)
+                new TextDisplayBuilder().setContent(`> <:info:1562333958090399816> Discover new events [here](https://discord.gg/3HYkqmuVth)!`)
             )
             .addSeparatorComponents(new SeparatorBuilder().setDivider(true).setSpacing(SeparatorSpacingSize.Small))
             .addTextDisplayComponents(
